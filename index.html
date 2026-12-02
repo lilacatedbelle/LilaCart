@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LilaCart | Everything You Love</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- HEADER --> 
+    <header class="header">
+      <div class="logo"><span>Lila</span>Cart</div>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search products..." />
+        <button>Search</button>
+      </div>
+
+      <div class="header-actions">
+        <a href="#">♡ Wishlist</a>
+        <a href="#">🛒 Cart</a>
+      </div>
+    </header>
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#categories">Categories</a>
+      <a href="#deals">Deals</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+      <div class="hero-text">
+        <p class="small-text">WELCOME TO LILACART</p>
+
+        <h1>
+          Everything You Love,
+          <span>In One Cart.</span>
+        </h1>
+
+        <p>
+          Discover fashion, beauty, technology, accessories and more, all in one
+          beautiful shopping space.
+        </p>
+
+        <a href="#products" class="shop-button"> Shop Now </a>
+      </div>
+
+      <div class="hero-image">
+        <img
+          src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=80"
+          alt="Shopping bags"
+        />
+      </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section class="categories" id="categories">
+      <div class="section-title">
+        <p>EXPLORE</p>
+        <h2>Shop By Category</h2>
+      </div>
+
+      <div class="category-grid">
+        <a href="#products" class="category-card">
+          <div class="category-icon">👗</div>
+          <h3>Fashion</h3>
+          <p>Clothes & outfits</p>
+        </a>
+
+        <a href="#products" class="category-card">
+          <div class="category-icon">👟</div>
+          <h3>Shoes</h3>
+          <p>Step in style</p>
+        </a>
+
+        <a href="#products" class="category-card">
+          <div class="category-icon">💄</div>
+          <h3>Beauty</h3>
+          <p>Beauty & self-care</p>
+        </a>
+
+        <a href="#products" class="category-card">
+          <div class="category-icon">💍</div>
+          <h3>Jewelry</h3>
+          <p>Shine beautifully</p>
+        </a>
+
+        <a href="#products" class="category-card">
+          <div class="category-icon">👜</div>
+          <h3>Bags</h3>
+          <p>Bags & accessories</p>
+        </a>
+
+        <a href="#products" class="category-card">
+          <div class="category-icon">💻</div>
+          <h3>Tech</h3>
+          <p>Smart technology</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- DEALS -->
+    <section class="deals" id="deals">
+      <div class="deal-content">
+        <p>LIMITED TIME OFFER</p>
+
+        <h2>Big Deals, Pretty Prices ✨</h2>
+
+        <span> Enjoy amazing products at special prices. </span>
+
+        <a href="#products" class="deal-button"> Shop Deals </a>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products" id="products">
+      <div class="section-title">
+        <p>OUR COLLECTION</p>
+
+        <h2>Featured Products</h2>
+      </div>
+
+      <div class="product-grid">
+        <!-- PRODUCT 1 -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="discount">-20%</span>
+
+            <img
+              src="./LILACART_files/fashion.jpg"
+              alt="Women's fashion outfit"
+            />
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">Fashion</p>
+
+            <h3>Elegant Women's Outfit</h3>
+
+            <div class="price">
+              <strong>KSh 2,400</strong>
+              <del>KSh 3,000</del>
+            </div>
+
+            <button class="cart-button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- PRODUCT 2 -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="discount">-15%</span>
+
+            <img src="./LILACART_files/shoes.jpg" alt="Sneakers" />
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">Shoes</p>
+
+            <h3>Classic Sneakers</h3>
+
+            <div class="price">
+              <strong>KSh 3,400</strong>
+              <del>KSh 4,000</del>
+            </div>
+
+            <button class="cart-button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- PRODUCT 3 -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="LILACART_files/beauty.jpg" alt="Beauty products" />
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">Beauty</p>
+
+            <h3>Beauty Essentials</h3>
+
+            <div class="price">
+              <strong>KSh 1,850</strong>
+            </div>
+
+            <button class="cart-button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- PRODUCT 4 -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="discount">-25%</span>
+
+            <img src="./LILACART_files/jewelry.jpg" alt="Jewelry" />
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">Jewelry</p>
+
+            <h3>Gold Jewelry Set</h3>
+
+            <div class="price">
+              <strong>KSh 1,500</strong>
+
+              <del>KSh 2,000</del>
+            </div>
+
+            <button class="cart-button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- PRODUCT 5 -->
+        <article class="product-card">
+          <div class="product-image">
+            <img src="./LILACART_files/bag.jpg" alt="Handbag" />
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">Bags</p>
+
+            <h3>Elegant Handbag</h3>
+
+            <div class="price">
+              <strong>KSh 2,800</strong>
+            </div>
+
+            <button class="cart-button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- PRODUCT 6 -->
+        <article class="product-card">
+          <div class="product-image">
+            <span class="discount">-10%</span>
+
+            <img src="./LILACART_files/smartwatch.jpg" alt="Smart watch" />
+          </div>
+
+          <div class="product-info">
+            <p class="product-category">Tech</p>
+
+            <h3>Smart Watch</h3>
+
+            <div class="price">
+              <strong>KSh 4,500</strong>
+
+              <del>KSh 5,000</del>
+            </div>
+
+            <button class="cart-button">Add to Cart</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- NEWSLETTER -->
+    <section class="newsletter">
+      <div>
+        <h2>Stay in the LilaCart Circle 💜</h2>
+
+        <p>Get updates about new products and special offers.</p>
+      </div>
+
+      <form>
+        <input type="email" placeholder="Enter your email" />
+
+        <button type="submit">Subscribe</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <h2><span>Lila</span>Cart</h2>
+
+          <p>Everything you love, in one cart.</p>
+        </div>
+
+        <div class="footer-column">
+          <h3>Shop</h3>
+
+          <a href="#">Fashion</a>
+          <a href="#">Shoes</a>
+          <a href="#">Beauty</a>
+          <a href="#">Jewelry</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Help</h3>
+
+          <a href="#">Contact Us</a>
+          <a href="#">Delivery</a>
+          <a href="#">Returns</a>
+          <a href="#">FAQs</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Follow Us</h3>
+
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">Facebook</a>
+        </div>
+      </div>
+
+      <div class="copyright">
+        <p>© 2026 LilaCart. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
